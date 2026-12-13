@@ -9,6 +9,11 @@
 - **Evaluación:** Sumativa
 - **Actividad:** Desarrollando componentes frontend con calidad en el código
 
+## Aplicación publicada
+
+- [ActivaFit - GitHub Pages](https://valeriaacevedoc.github.io/fitness-valeria-acevedo-PFY2202/)
+- [Repositorio GitHub](https://github.com/ValeriaAcevedoC/fitness-valeria-acevedo-PFY2202)
+
 ## Descripción del proyecto
 
 ActivaFit es una aplicación web desarrollada con React, JavaScript, HTML y CSS, orientada al registro y seguimiento de planes de entrenamiento personal.
